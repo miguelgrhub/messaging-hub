@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to NexusTours</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        table {
+            border-spacing: 0;
+            mso-cellspacing: 0;
+            mso-padding-alt: 0;
+        }
+
+        td {
+            padding: 0;
+        }
+
+        img {
+            border: 0;
+            outline: none;
+            text-decoration: none;
+        }
+
+        .wrapper {
+            width: 100%;
+            table-layout: fixed;
+            background-color: #f4f4f4;
+        }
+
+        .main {
+            background-color: #F7F9FC;
+            margin: 0 auto;
+            width: 100%;
+            max-width: 670px;
+            border-spacing: 0;
+            color: #333333;
+        }
+
+        .button {
+            background-color: #ff5e14;
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 6px 24px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            font-size: 14px;
+        }
+
+        .contact-btn {
+            background-color: #ff5e14;
+            color: #ffffff !important;
+            text-decoration: none;
+            padding: 12px 0;
+            border-radius: 25px;
+            font-weight: bold;
+            display: block;
+            text-align: center;
+        }
+
+        .contact-btn img {
+            vertical-align: middle;
+            margin-right: 8px;
+            margin-top: -2px;
+        }
+
+        /* Mobile Styles */
+        @media screen and (max-width: 600px) {
+            .btn-container {
+                display: block !important;
+                width: 100% !important;
+                padding: 0 !important;
+                margin-bottom: 10px !important;
+            }
+
+            .btn-spacer {
+                display: none !important;
+            }
+
+            .contact-btn {
+                width: 100% !important;
+                box-sizing: border-box;
+            }
+
+            .stack-column {
+                display: block !important;
+                width: 100% !important;
+            }
+
+            .card-padding {
+                padding: 20px !important;
+            }
+
+            .excursion-card {
+                padding: 15px !important;
+            }
+
+            .excursion-img {
+                padding-right: 0 !important;
+                padding-bottom: 15px !important;
+            }
+
+            .excursion-img img {
+                max-width: 100% !important;
+                width: 100% !important;
+                height: auto !important;
+            }
+
+            .hero-title {
+                font-size: 24px !important;
+            }
+
+            .hero-subtitle {
+                font-size: 18px !important;
+            }
+
+            .main-content {
+                padding: 15px !important;
+            }
+
+            .hero-bg {
+                height: 268px !important;
+                background-size: cover !important;
+            }
+
+            .hero-logo {
+                width: 172px !important;
+                height: auto !important;
+            }
+        }
+    
+            /* Holafly only: responsive website-style banner */
+            #Holafly .holafly-mobile { display: none !important; max-height: 0 !important; overflow: hidden !important; mso-hide: all !important; }
+            #Holafly .holafly-desktop { display: table !important; }
+            @media only screen and (max-width: 600px) {
+                #Holafly .holafly-desktop { display: none !important; max-height: 0 !important; overflow: hidden !important; mso-hide: all !important; }
+                #Holafly .holafly-mobile { display: table !important; max-height: none !important; overflow: visible !important; mso-hide: none !important; }
+                #Holafly .holafly-mobile-title { font-size: 20px !important; line-height: 25px !important; }
+                #Holafly .holafly-mobile-discount { font-size: 30px !important; line-height: 37px !important; }
+                #Holafly .holafly-mobile-button { width: 166px !important; }
+            }
+            @media only screen and (max-width: 380px) {
+                #Holafly .holafly-mobile-title { font-size: 18px !important; line-height: 23px !important; }
+                #Holafly .holafly-mobile-discount { font-size: 26px !important; }
+                #Holafly .holafly-mobile-button { width: 137px !important; }
+            }
+</style>
+</head>
+
+<body>
+    <center class="wrapper">
+        <!--[if (gte mso 9)|(IE)]>
+        <table width="670" align="center" cellpadding="0" cellspacing="0" border="0">
+            <tr>
+                <td>
+        <![endif]-->
+        <table class="main" width="100%" border="0" cellpadding="0" cellspacing="0" align="center"
+            style="max-width: 670px;">
+            <!-- Header Image -->
+            <tr>
+                <td background="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/welcome/hero.png"
+                    bgcolor="#F7F9FC" width="100%" valign="top" class="hero-bg"
+                    style="background: url('https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/welcome/hero.png') center top / cover no-repeat; height: 353px; background-size: cover;">
+                    <!--[if gte mso 9]>
+                    <v:rect xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:670px;height:353px;">
+                        <v:fill type="frame" src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/welcome/hero.png" color="#ffffff" />
+                        <v:textbox inset="0,0,0,0">
+                    <![endif]-->
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                        <tr>
+                            <td align="center" style="padding-top: 30px;">
+                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/logos/nexustours.png"
+                                    alt="NexusTours" width="226" class="hero-logo"
+                                    style="display: block; width: 226px; height: auto;">
+                            </td>
+                        </tr>
+                    </table>
+                    <!--[if gte mso 9]>
+                        </v:textbox>
+                    </v:rect>
+                    <![endif]-->
+                </td>
+            </tr>
+
+            <!-- Welcome Text -->
+            <tr>
+                <td align="center" style="padding: 30px 20px 20px 20px;">
+                    <h2 class="hero-subtitle" style="margin: 0; font-size: 20px; color: #555555; font-weight: normal;">
+                        Welcome <span style="color: #ff5e14; font-weight: bold;">{{guest_name}}</span>!</h2>
+                    <h1 class="hero-title" style="margin: 10px 0 0 0; font-size: 28px; color: #555555;">Reserve now before today’s 
+                        <span style="color: #ff2b4a;">top experiences fill up</span>
+                    </h1>
+                </td>
+            </tr>
+
+            <!-- Excursions -->
+            <tr>
+                <td class="main-content" style="padding: 10px 30px;">
+                    <!-- Excursion 1 -->
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0"
+                        style="background-color: #F7F9FC; border: 1px solid #E5E5E5; border-radius: 15px; margin-bottom: 20px;">
+                        <tr>
+                            <td class="excursion-card" style="padding: 20px;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <!-- Image placeholder for excursion -->
+                                        <td class="stack-column excursion-img" width="45%" valign="top"
+                                            style="padding-right: 20px;">
+                                            <img src="{{excursion_1_photo}}" alt="Excursion" width="100%"
+                                                style="max-width: 250px; display: block; border-radius: 10px;">
+                                        </td>
+                                        <td class="stack-column" width="55%" valign="middle">
+                                            <h3 style="margin: 0 0 5px 0; font-size: 16px; color: #333333;">
+                                                {{excursion_1_name}}</h3>
+                                            <p style="margin: 0 0 10px 0; font-size: 12px; color: #777777;">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/generico/icon-location.png"
+                                                    alt="Location" width="10"
+                                                    style="vertical-align: middle; padding-right: 5px;">
+                                                {{content_destination}}
+                                            </p>
+                                            <p
+                                                style="margin: 0 0 15px 0; font-size: 13px; color: #777777; line-height: 1.4;">
+                                                {{excursion_1_description}}</p>
+                                            <a href="{{excursion_1_link}}"
+                                                class="button">Book Now +</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <!-- Excursion 2 -->
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0"
+                        style="background-color: #F7F9FC; border: 1px solid #E5E5E5; border-radius: 15px; margin-bottom: 30px;">
+                        <tr>
+                            <td class="excursion-card" style="padding: 20px;">
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <!-- Image placeholder for excursion -->
+                                        <td class="stack-column excursion-img" width="45%" valign="top"
+                                            style="padding-right: 20px;">
+                                            <img src="{{excursion_2_photo}}" alt="Excursion" width="100%"
+                                                style="max-width: 250px; display: block; border-radius: 10px;">
+                                        </td>
+                                        <td class="stack-column" width="55%" valign="middle">
+                                            <h3 style="margin: 0 0 5px 0; font-size: 16px; color: #333333;">
+                                                {{excursion_2_name}}</h3>
+                                            <p style="margin: 0 0 10px 0; font-size: 12px; color: #777777;">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/generico/icon-location.png"
+                                                    alt="Location" width="10"
+                                                    style="vertical-align: middle; padding-right: 5px;">
+                                                {{content_destination}}
+                                            </p>
+                                            <p
+                                                style="margin: 0 0 15px 0; font-size: 13px; color: #777777; line-height: 1.4;">
+                                                {{excursion_2_description}}</p>
+                                            <a href="{{excursion_2_link}}"
+                                                class="button">Book Now +</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+            <!-- Holafly: desktop y móvil, sin QR -->
+            <tr>
+                <td align="center" style="padding:20px 0 24px 0;">
+                    <!-- Holafly: fiel al bloque NexusTours; escritorio y móvil, sin QR -->
+                <table id="Holafly" class="margin-bottom-22" role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" style="border-collapse:separate;">
+                    <tr><td align="center" style="padding:0 15px;">
+                        <!-- Desktop: horizontal white card -->
+                        <table class="holafly-desktop" role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" style="display:table;width:100%;max-width:570px;table-layout:fixed;background:#ffffff;border-radius:16px;border-collapse:separate;">
+                            <tr>
+                                <td width="22%" valign="middle" style="width:22%;padding:10px 0 10px 0;">
+                                    <div style="width:100%;height:93px;position:relative;overflow:hidden;border-radius:11px 0 0 11px;">
+                                        <a href="https://holafly.sjv.io/PzvvAM" target="_blank" style="display:block;text-decoration:none;">
+                                            <img src="https://www.nexustours.com/_astro/photo.DJh19kg5.webp" width="122" height="93" alt="Holafly eSIM for travelers" style="width:100%;height:93px;max-width:122px;display:block;object-fit:cover;object-position:center center;border:0;border-radius:11px 0 0 11px;" />
+                                        </a>
+                                        <div style="pointer-events:none;position:absolute;top:0;right:0;width:38px;height:93px;background:linear-gradient(to right,rgba(255,255,255,0),#ffffff 100%);"></div>
+                                    </div>
+                                </td>
+                                <td width="54%" valign="middle" style="width:54%;padding:10px 11px 10px 16px;">
+                                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="border-collapse:collapse;"><tr>
+                                        <td style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:20px;font-weight:700;color:#f13d5b;padding-right:8px;white-space:nowrap;">Holafly</td>
+                                        <td style="border-radius:20px;background:#fffdf0;padding:4px 9px;font-family:Arial,Helvetica,sans-serif;font-size:9px;line-height:12px;font-weight:800;letter-spacing:1px;color:#ff5d21;white-space:nowrap;">ESIM OFFER</td>
+                                    </tr></table>
+                                    <div style="padding-top:8px;font-family:Arial,Helvetica,sans-serif;font-size:19px;line-height:23px;letter-spacing:-0.6px;font-weight:800;color:#0b1628;">Are you out of <span style="color:#ff5b22;">mobile data?</span></div>
+                                    <div style="padding-top:9px;font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:15px;font-weight:400;color:#5f6f89;white-space:nowrap;"><span style="color:#00b9cf;">&#9678;</span>&nbsp; Worldwide eSIM <span style="color:#ffad8f;">&nbsp;&bull;&nbsp;</span> No roaming fees</div>
+                                </td>
+                                <td width="24%" valign="middle" align="center" style="width:24%;border-left:1px dashed #d6d6d6;padding:12px 8px 12px 11px;">
+                                    <div style="font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:23px;line-height:28px;letter-spacing:-1px;white-space:nowrap;color:#08162a;"><span style="color:#ff5b22;">10%</span> OFF</div>
+                                    <table role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" style="margin:5px auto 0;border-collapse:separate;"><tr><td align="center" bgcolor="#ff5c1f" style="background:#ff5c1f;border-radius:9px;">
+                                        <a href="https://holafly.sjv.io/PzvvAM" target="_blank" style="display:block;padding:10px 3px;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:16px;font-weight:800;text-decoration:none;color:#ffffff;white-space:nowrap;">Get now!&nbsp; &#8594;</a>
+                                    </td></tr></table>
+                                </td>
+                            </tr>
+                        </table>
+                        <!-- Mobile: photo across the top and stacked white content -->
+                        <table class="holafly-mobile" role="presentation" border="0" cellspacing="0" cellpadding="0" width="100%" style="display:none;max-height:0;overflow:hidden;mso-hide:all;width:100%;background:#ffffff;border:1px solid #f0f0f0;border-radius:20px;border-collapse:separate;">
+                            <tr><td style="padding:0;border-radius:19px 19px 0 0;overflow:hidden;">
+                                <div style="height:112px;position:relative;overflow:hidden;border-radius:19px 19px 0 0;">
+                                    <a href="https://holafly.sjv.io/PzvvAM" target="_blank" style="display:block;">
+                                        <img src="https://www.nexustours.com/_astro/photo.DJh19kg5.webp" width="570" height="112" alt="Traveler using her phone" style="display:block;border:0;width:100%;height:112px;object-fit:cover;object-position:center 55%;border-radius:19px 19px 0 0;" />
+                                    </a>
+                                    <div style="pointer-events:none;position:absolute;left:0;right:0;bottom:0;height:58px;background:linear-gradient(to bottom,rgba(255,255,255,0),#ffffff 98%);"></div>
+                                </div>
+                            </td></tr>
+                            <tr><td align="center" style="padding:0 9px 19px 9px;background:#ffffff;border-radius:0 0 19px 19px;">
+                                <table align="center" role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin:0 auto;border-collapse:collapse;"><tr>
+                                    <td style="font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:21px;font-weight:700;color:#f13d5b;padding-right:10px;white-space:nowrap;">Holafly</td>
+                                    <td style="border-radius:20px;background:#fffdf0;padding:5px 10px;font-family:Arial,Helvetica,sans-serif;font-size:9px;line-height:12px;font-weight:800;letter-spacing:1.2px;color:#ff5d21;white-space:nowrap;">ESIM OFFER</td>
+                                </tr></table>
+                                <div class="holafly-mobile-title" style="margin:5px auto 5px;font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:20px;line-height:25px;letter-spacing:-0.5px;color:#0b1628;text-align:center;">Are you out of mobile data?</div>
+                                <table role="presentation" border="0" cellspacing="0" cellpadding="0" style="margin:0 auto;border-collapse:separate;"><tr>
+                                    <td class="holafly-mobile-discount" style="font-family:Arial,Helvetica,sans-serif;font-weight:500;font-size:30px;line-height:37px;letter-spacing:-1px;color:#101c2e;white-space:nowrap;padding-right:12px;">10% OFF</td>
+                                    <td><table class="holafly-mobile-button" width="166" role="presentation" border="0" cellspacing="0" cellpadding="0" style="width:166px;border-collapse:separate;"><tr><td bgcolor="#ff5c1f" align="center" style="border-radius:9px;background:#ff5c1f;">
+                                        <a href="https://holafly.sjv.io/PzvvAM" target="_blank" style="display:block;padding:12px 8px;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:16px;font-weight:800;text-decoration:none;color:#ffffff;white-space:nowrap;">Get now!&nbsp; &#8594;</a>
+                                    </td></tr></table></td>
+                                </tr></table>
+                            </td></tr>
+                        </table>
+                    </td></tr>
+                </table>
+                </td>
+            </tr>
+
+            <!-- Meet & Greet Title -->
+            <tr>
+                <td align="center" style="padding: 0 30px;">
+                    <h2 style="margin: 0; font-size: 22px; color: #ff5e14;">Our "Meet & Greet"</h2>
+                    <h3 style="margin: 5px 0 20px 0; font-size: 16px; color: #333333;">Make the most out of your stay
+                    </h3>
+                </td>
+            </tr>
+
+            <!-- Meet & Greet Card -->
+            <tr>
+                <td class="main-content" style="padding: 0 30px 40px 30px;">
+                    <table width="100%" border="0" cellpadding="0" cellspacing="0"
+                        style="background-color: #ffffff; border: 1px solid #eaeaea; border-radius: 15px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
+                        <tr>
+                            <td class="card-padding" style="padding: 30px;">
+                                <p style="margin: 0 0 20px 0; font-size: 14px; color: #555555; line-height: 1.6;">
+                                    Be sure to attend your meet and greet briefing at your Hotel to get the lowdown of
+                                    <span style="color: #ff5e14; font-weight: bold;">{{content_destination}}</span>. Ask
+                                    your representative and feel free to approach them for personalized recommendations.
+                                    <strong>Don't want to leave the room? Click here to contact us 24/7:</strong>
+                                </p>
+
+                                <!-- Contact Buttons -->
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td class="btn-container" width="48%" valign="top">
+                                            <a href="tel:{{rep_phone}}" class="contact-btn">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/generico/button-call.png"
+                                                    alt="Call" width="30"> Call us
+                                            </a>
+                                        </td>
+                                        <td class="btn-spacer" width="4%" valign="top"
+                                            style="font-size: 1px; line-height: 1px;">&nbsp;</td>
+                                        <td class="btn-container" width="48%" valign="top">
+                                            <a href="https://wa.me/529981472600?text=Got%20it.%20Let's%20connect%20you%20to%20a%20NexusTours%20expert."
+                                                target="_blank" class="contact-btn">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/2026/generico/button-whatsapp.png"
+                                                    alt="WhatsApp" width="30">
+                                                Whatsapp
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+
+            <!-- Footer -->
+            <tr>
+                <td align="center" bgcolor="#333333" style="background-color: #333333; padding: 40px 20px;">
+                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                        <tr>
+                            <td align="center" style="padding-bottom: 25px;">
+                                <a href="https://www.nexustours.com?utm_source=nexusb2c&utm_medium=mail&utm_campaign=welcome" target="_blank"
+                                    style="font-family: Arial, sans-serif; font-size: 20px; font-weight: bold; color: #ffffff; text-decoration: none;">
+                                    www.nexustours.com
+                                </a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center" style="padding-bottom: 25px;">
+                                <table border="0" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://www.facebook.com/nexus.tours.activities" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-facebook.png"
+                                                    alt="Facebook" width="24" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://x.com/nexustours" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-x.png"
+                                                    alt="X" width="38" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://www.linkedin.com/company/nexustours/" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-linkedin.png"
+                                                    alt="LinkedIn" width="38" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://www.instagram.com/nexustours/" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-instagram.png"
+                                                    alt="Instagram" width="38" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://beacons.ai/nexustours" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-tripadvisor.png"
+                                                    alt="TripAdvisor" width="24" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                        <td style="padding: 0 8px;">
+                                            <a href="https://beacons.ai/nexustours" target="_blank">
+                                                <img src="https://aws-bucket-nexus-gr-hub.s3.us-east-2.amazonaws.com/correos-imagenes/flash-sale/2026-06-25/logo-whatsapp.png"
+                                                    alt="WhatsApp" width="24" style="width: 38px; height: auto;" />
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center" style="padding-bottom: 20px;">
+                                <a href="https://www.nexustours.com/terms-and-conditions?utm_source=nexusb2c&utm_medium=mail&utm_campaign=welcome"
+                                    target="_blank"
+                                    style="font-family: Arial, sans-serif; font-size: 14px; color: #ffffff; text-decoration: none; padding: 0 10px;">Terms
+                                    and Conditions</a>
+                                <span style="color: #ffffff; font-size: 14px;">|</span>
+                                <a href="https://www.nexustours.com/privacy-policy?utm_source=nexusb2c&utm_medium=mail&utm_campaign=welcome"
+                                    target="_blank"
+                                    style="font-family: Arial, sans-serif; font-size: 14px; color: #ffffff; text-decoration: none; padding: 0 10px;">Privacy
+                                    Policy</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td align="center"
+                                style="font-family: Arial, sans-serif; font-size: 12px; color: #aaaaaa !important; line-height: 1.5; padding: 0 20px;">
+                                &copy; 1999–2026 NexusTours Los Olivos 66 Boulevard Colosio mza 66, sm 310, lote
+                                24, 77560 Cancún, Q.R.
+                                Add nexuspromotions<span>@</span>nexustours<span>.</span>com to your address book to
+                                ensure you receive the NexusTours newsletter.
+                            </td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+        <!--[if (gte mso 9)|(IE)]>
+                </td>
+            </tr>
+        </table>
+        <![endif]-->
+    </center>
+</body>
+
+</html>
